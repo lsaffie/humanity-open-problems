@@ -1,0 +1,66 @@
+name: Progress report
+description: Report progress or a claimed solution for an existing problem
+title: "[Progress] "
+labels: ["progress"]
+body:
+  - type: input
+    id: problem_id
+    attributes:
+      label: Problem id
+      description: For example MED-001-S1.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: new_status
+    attributes:
+      label: Proposed status
+      options:
+        - partial-progress
+        - claimed
+        - disputed
+        - no change
+    validations:
+      required: true
+
+  - type: input
+    id: who
+    attributes:
+      label: Who did the work
+      description: Name the model and the person or organization that ran it.
+    validations:
+      required: true
+
+  - type: input
+    id: artifact
+    attributes:
+      label: Artifact link
+      description: Code, proof file, dataset or write-up. A claim without an artifact is not accepted.
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What you did, and what you did not do.
+    validations:
+      required: true
+
+  - type: textarea
+    id: uncertainty
+    attributes:
+      label: Known gaps
+      description: State what is unproven, unchecked or uncertain.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: honesty
+    attributes:
+      label: Declaration
+      options:
+        - label: Every step I report was actually performed.
+          required: true
+        - label: I am not asking for the status "verified".
+          required: true

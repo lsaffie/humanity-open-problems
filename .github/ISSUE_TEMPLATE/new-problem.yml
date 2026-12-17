@@ -1,0 +1,103 @@
+name: New problem
+description: Propose a problem for the list
+title: "[Problem] "
+labels: ["new-problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read SCOPE.md before you file this. Entries without a verification
+        path are not accepted.
+
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: Short title, under 120 characters.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain
+      options:
+        - mathematics
+        - physics
+        - biology
+        - medicine
+        - neuroscience
+        - climate-and-energy
+        - materials-and-chemistry
+        - computing
+    validations:
+      required: true
+
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - grand-challenge
+        - subproblem
+    validations:
+      required: true
+
+  - type: input
+    id: parent
+    attributes:
+      label: Parent id
+      description: Required for a subproblem. Leave empty for a grand challenge.
+
+  - type: dropdown
+    id: tractability
+    attributes:
+      label: Tractability
+      options:
+        - "A: reasoning over existing data and theory"
+        - "B: large computation over a trusted model"
+        - "C: needs new measurements or laboratory work"
+    validations:
+      required: true
+
+  - type: textarea
+    id: statement
+    attributes:
+      label: Problem
+      description: State the question. Say what counts as an answer.
+    validations:
+      required: true
+
+  - type: textarea
+    id: matters
+    attributes:
+      label: Why it matters
+      description: Give the scale of the benefit. Cite a source for any number.
+    validations:
+      required: true
+
+  - type: textarea
+    id: known
+    attributes:
+      label: What is known
+      description: Current state, main results, main barrier.
+    validations:
+      required: true
+
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification path
+      description: How a claimed answer gets checked, and by whom.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: I read SCOPE.md and this entry breaks none of the safety exclusions.
+          required: true
+        - label: I searched index.json and this is not a duplicate.
+          required: true

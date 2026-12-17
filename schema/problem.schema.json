@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/OWNER/humanity-open-problems/schema/problem.schema.json",
+  "title": "Humanity Open Problems entry",
+  "description": "Field definitions for the YAML block at the top of each problem file.",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "domain",
+    "level",
+    "tractability",
+    "status",
+    "last_updated"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]{3,4}-[0-9]{3}(-S[0-9]+)?$",
+      "description": "Domain letters, a hyphen, a three-digit number. A subproblem appends -S and a number."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 120
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "mathematics",
+        "physics",
+        "biology",
+        "medicine",
+        "neuroscience",
+        "climate-and-energy",
+        "materials-and-chemistry",
+        "computing"
+      ]
+    },
+    "level": {
+      "type": "string",
+      "enum": ["grand-challenge", "subproblem"],
+      "description": "A subproblem must name a parent."
+    },
+    "parent": {
+      "type": ["string", "null"],
+      "pattern": "^[A-Z]{3,4}-[0-9]{3}$",
+      "description": "The id of the grand challenge. Null for a grand challenge."
+    },
+    "tractability": {
+      "type": "string",
+      "enum": ["A", "B", "C"],
+      "description": "A: reasoning over existing data. B: large computation. C: needs new measurements."
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "partial-progress",
+        "claimed",
+        "under-review",
+        "verified",
+        "disputed"
+      ]
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    }
+  }
+}

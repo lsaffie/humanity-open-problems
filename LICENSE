@@ -1,0 +1,25 @@
+Humanity Open Problems
+
+Content licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+SPDX-License-Identifier: CC-BY-4.0
+
+This licence applies to all content in this repository, including the problem
+files under problems/, the documentation, and index.json.
+
+You are free to share and adapt this material for any purpose, including
+commercial use, if you give appropriate credit, link to the licence, and state
+whether you made changes.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+Attribution for this repository:
+"Humanity Open Problems contributors, CC BY 4.0,
+https://github.com/OWNER/humanity-open-problems"
+
+The scripts under scripts/ are licensed separately under the MIT licence.
+See LICENSE-CODE.
+
+NOTE FOR THE REPOSITORY OWNER: replace this file with the full CC BY 4.0
+legal text so that GitHub detects the licence automatically. Use
+"Add file" then "Create new file", type LICENSE, and pick the template.
