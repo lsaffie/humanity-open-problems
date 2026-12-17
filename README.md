@@ -87,6 +87,10 @@ This repository links to these projects instead of copying them.
 - Scientific Challenge Atlas, by the Michigan Institute for Computational Discovery and Engineering. Problems that reasoning and computation alone can solve.
 - Fundamental Development Gap Map, by Convergent Research. Research and development gaps and the infrastructure that would close them.
 
-## Licence
+## Licences
 
-Content is licensed under [CC BY 4.0](LICENSE). Scripts are licensed under the [MIT licence](LICENSE-CODE).
+- Content is licensed under [CC BY 4.0](LICENSE). This covers the problem files under `problems/`, the documentation and `index.json`.
+- Scripts under `scripts/` are licensed under the MIT licence. See [LICENSE-CODE](LICENSE-CODE).
+
+Attribution for this repository:
+"Humanity Open Problems contributors, CC BY 4.0, https://github.com/lsaffie/humanity-open-problems"

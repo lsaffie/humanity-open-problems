@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/OWNER/humanity-open-problems/schema/problem.schema.json",
+  "$id": "https://github.com/lsaffie/humanity-open-problems/schema/problem.schema.json",
   "title": "Humanity Open Problems entry",
   "description": "Field definitions for the YAML block at the top of each problem file.",
   "type": "object",
